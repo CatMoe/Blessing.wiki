@@ -94,7 +94,7 @@ class TestCommand : ICommand {
 
  > *1: 您也可以从别的方法获取到您的命令描述. `TestCommand().description()` 这取决于您有哪些东西会获取到它. 默认情况下 help命令会 ——是的 这是预期行为.
 
- > *2.1: 您不能直接返回null. 如果您正在使用Java 请`return new HashMap<>();` 如果是Kotlin 则为`return HashMap<Int, List<String>>()`.  
+ > *2.1: 您不能直接返回null. 如果您正在使用Java 请`return new HashMap<>();` 如果是Kotlin 则为`return mutableMapOf()`.  
  > *2.2: 不要返回太大的Map 除非您知道您自己在做什么. 如果您的命令需要包含非常多个特定参数 您应使用别的方法实现.
 
 
@@ -122,7 +122,7 @@ class TestCommand : ICommand {
         MessageUtil.sendMessage(sender, "This is test command!")
     }
 
-    override fun tabComplete(): MutableMap<Int, List<String>> { return HashMap<Int, List<String>>() }
+    override fun tabComplete(): MutableMap<Int, List<String>> { return mutableMapOf() }
 }
 ```
 
