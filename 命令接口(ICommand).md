@@ -1,3 +1,6 @@
+> 此内容已过时 需要更新. 有关方法的变动 您可以查看其它命令作为参考.
+> 有关命令注解的变动可以查看提交 [532e9fc](https://github.com/CatMoe/MoeFilter/commit/532e9fc2a464eae6a179355c86b1d0289ed5c99d)``
+
 ## 1. 实现 ICommand 接口.
   
  > 通过
