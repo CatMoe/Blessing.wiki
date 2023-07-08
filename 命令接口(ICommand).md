@@ -54,6 +54,7 @@ class TestCommand : ICommand {
 package catmoe.anonymous.test
 
 import catmoe.fallencrystal.moefilter.api.command.ICommand
+import catmoe.fallencrystal.moefilter.util.message.v2.packet.type.MessagesType
 import catmoe.fallencrystal.moefilter.util.v2.MessageUtil
 import net.md_5.bungee.api.CommandSender
 
@@ -65,7 +66,7 @@ import net.md_5.bungee.api.CommandSender
 class TestCommand : ICommand {
 
     override fun execute(sender: CommandSender, args: Array<out String>?) {
-        MessageUtil.sendMessage(sender, "This is test command!")
+        MessageUtil.sendMessage(sender, MessagesType.CHAT, "This is test command!")
     }
 
     override fun tabComplete(): MutableMap<Int, List<String>> { return mutableMapOf() }
