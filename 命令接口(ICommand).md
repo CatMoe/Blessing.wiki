@@ -39,10 +39,10 @@ class TestCommand : ICommand {
 
 对于命令的描述 请查看此列表:
 
-  - `@Command("命令")` `可空` - 命令应该叫什么 如果没有此注解 将会将类名自动转换为小写的string并替换掉command `(e.x TestCommand -> /moefilter test)`
-  - `@CommandDescription(DescriptionFrom.<?>, "注释")` `不可空` - 命令的注释应该为什么. 如果`DiscriptionFrom`为`STRING`, 则会返回字符串中的内容. 如果为`MESSAGE_PATH` 则会根据字符串中的消息路径获取`messages.conf`中的特定字符串.
-  - `@CommandPermission("permission")` `可空` - 执行命令所需的权限. 如果没有此注解 将会使用 `moefilter.$命令名` 作为使用权限.
-  - `@CommandUsage(["/moefilter test"])` `不可空` - 命令的用法. 在帮助命令中展示的用法. 如果不想填 可以选择`[]`. 如果想添加多个用法 您可以这么做. `["/moefilter test", "/moefilter test ?", ...]`
+  - `@Command("命令")` - 命令应该叫什么 如果没有此注解 将会将类名自动转换为小写的string并替换掉command `(e.x TestCommand -> /moefilter test)`
+  - `@CommandDescription(DescriptionFrom.<?>, "注释")` - 命令的注解应该为什么. 如果`DiscriptionFrom`为`STRING`, 则会返回字符串中的内容. 如果为`MESSAGE_PATH` 则会根据字符串中的消息路径获取`messages.conf`中的特定字符串. 如果没有该注释则会返回`This command dont have description.`
+  - `@CommandPermission("permission")` - 执行命令所需的权限. 如果没有此注解 将会使用 `moefilter.$命令名` 作为使用权限.
+  - `@CommandUsage(["/moefilter test"])` - 命令的用法. 在帮助命令中展示的用法. 如果想添加多个用法 您可以这么做. `["/moefilter test", "/moefilter test ?", ...]`. 如果没有此注解或为`[]`. 则在帮助页面不会看到任何命令用法.
   - `@ConsoleCanExecute` `可空` - 拥有此注解的命令类可以由控制台触发`execute()`方法. 如果没有此注解 控制台的命令列表将不返回此命令. 执行也将显示`"此命令只能由在线玩家执行" (可修改)`
   - `@DebugCommand` `可空` - 只有当启用了debug模式时 此命令才会被注册 否则将会被忽略
 
