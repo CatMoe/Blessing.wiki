@@ -44,6 +44,7 @@ class TestCommand : ICommand {
   - `@CommandPermission("permission")` `可空` - 执行命令所需的权限. 如果没有此注解 将会使用 `moefilter.$命令名` 作为使用权限.
   - `@CommandUsage(["/moefilter test"])` `不可空` - 命令的用法. 在帮助命令中展示的用法. 如果不想填 可以选择`[]`. 如果想添加多个用法 您可以这么做. `["/moefilter test", "/moefilter test ?", ...]`
   - `@ConsoleCanExecute` `可空` - 拥有此注解的命令类可以由控制台触发`execute()`方法. 如果没有此注解 控制台的命令列表将不返回此命令. 执行也将显示`"此命令只能由在线玩家执行" (可修改)`
+  - `@DebugCommand` `可空` - 只有当启用了debug模式时 此命令才会被注册 否则将会被忽略
 
 逐个填写完了之后 您可以查看第3步了.
 
