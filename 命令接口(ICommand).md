@@ -33,10 +33,9 @@ class TestCommand : ICommand {
 此实现需要需要两个超类方法:
 
   - `execute()` : 执行的内容
-  - `tabComplete()` : 返回命令补全 如果您不需要命令补全 您可以直接返回空HashMap`*2`. `Map<Integer, List<String>>`
+  - `tabComplete()` : 返回命令补全 如果您不需要命令补全 您可以直接返回空HashMap `return mutableMapOf()`
 
- > *1.1: 您不能直接返回null. 如果您正在使用Java 请`return new HashMap<>();` 如果是Kotlin 则为`return mutableMapOf()`.  
- > *1.2: 不要返回太大的Map 除非您知道您自己在做什么. 如果您的命令需要包含非常多个特定参数 您应使用别的方法实现.
+ > 不要返回太大的Map 除非您知道您自己在做什么. 如果您的命令需要包含非常多个特定参数 您应使用别的方法实现.
 
 对于命令的描述 请查看此列表:
 
