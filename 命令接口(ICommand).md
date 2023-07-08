@@ -50,7 +50,7 @@ class TestCommand : ICommand {
 这是一个可以直接使用的例子:
 
 ```
-package catmoe.fallencrystal.test
+package catmoe.anonymous.test
 
 import catmoe.fallencrystal.moefilter.api.command.ICommand
 import catmoe.fallencrystal.moefilter.util.v2.MessageUtil
@@ -62,13 +62,6 @@ import net.md_5.bungee.api.CommandSender
 @CommandUsage(["/moefilter test"])
 @ConsoleCanExecute
 class TestCommand : ICommand {
-    override fun command(): String { return "test" }
-
-    override fun allowedConsole(): Boolean { return true }
-
-    override fun description(): String { return "只是一个会发送Test的命令" }
-
-    override fun permission(): String { return "" }
 
     override fun execute(sender: CommandSender, args: Array<out String>?) {
         MessageUtil.sendMessage(sender, "This is test command!")
@@ -86,6 +79,8 @@ class TestCommand : ICommand {
 @CommandUsage(["/moefilter test"])
 @ConsoleCanExecute
 class TestCommand : ICommand {
+    // ...
+}
 ```
 
 如果您不想控制台执行此命令 则移除`@ConsoleCanExecute`注解即可
